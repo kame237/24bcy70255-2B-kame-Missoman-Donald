@@ -62,7 +62,7 @@ lib/
 
 **Made by:** kame missoman donald (24BCY70255)  
 **Last Updated:** April 25, 2026
-command to run the code: ./dev.bat
+vercel link: https://24bcy70255-2-b-kame-missoman-donald.vercel.app/
 name: Kame missoman donald 
 Uid: 24BCY70255
 exp:2B
